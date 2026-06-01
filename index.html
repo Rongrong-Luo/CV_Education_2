@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rongrong Luo | Program & Education Exchange Professional</title>
+  <meta name="description" content="Rongrong Luo is a bilingual program and education exchange professional with experience in U.S.-China education, public-sector programs, international development, communications, data reporting, and learning program design." />
+  <style>
+    :root {
+      --navy: #10233f;
+      --blue: #1f4e79;
+      --soft-blue: #eef5fb;
+      --gold: #b88a44;
+      --ink: #1f2933;
+      --muted: #667085;
+      --line: #e6e9ef;
+      --white: #ffffff;
+      --bg: #f8fafc;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1120px, 92%);
+      margin: 0 auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav {
+      height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-weight: 800;
+      color: var(--navy);
+      letter-spacing: -0.02em;
+    }
+
+    .logo span {
+      color: var(--gold);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--blue);
+    }
+
+    .hero {
+      padding: 92px 0 72px;
+      background: linear-gradient(135deg, #ffffff 0%, #f2f7fb 55%, #eaf1f8 100%);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      color: var(--gold);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      font-size: 0.78rem;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      color: var(--navy);
+      font-size: clamp(2.4rem, 6vw, 4.8rem);
+      line-height: 1.02;
+      letter-spacing: -0.055em;
+      margin-bottom: 22px;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1.05rem, 2vw, 1.35rem);
+      color: var(--blue);
+      font-weight: 650;
+      margin-bottom: 18px;
+    }
+
+    .hero-text {
+      color: var(--muted);
+      max-width: 720px;
+      font-size: 1.04rem;
+      margin-bottom: 30px;
+    }
+
+    .button-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 24px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      border: 1px solid transparent;
+      transition: 0.2s ease;
+    }
+
+    .button.primary {
+      background: var(--navy);
+      color: var(--white);
+      box-shadow: 0 12px 30px rgba(16, 35, 63, 0.18);
+    }
+
+    .button.primary:hover {
+      transform: translateY(-2px);
+      background: #18365f;
+    }
+
+    .button.secondary {
+      background: var(--white);
+      color: var(--navy);
+      border-color: var(--line);
+    }
+
+    .button.secondary:hover {
+      border-color: var(--blue);
+      color: var(--blue);
+    }
+
+    .profile-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      padding: 30px;
+      box-shadow: 0 24px 70px rgba(16, 35, 63, 0.09);
+    }
+
+    .profile-card h2 {
+      color: var(--navy);
+      font-size: 1.35rem;
+      margin-bottom: 14px;
+    }
+
+    .profile-list {
+      display: grid;
+      gap: 16px;
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    .profile-list strong {
+      color: var(--ink);
+      display: block;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 2px;
+    }
+
+    section {
+      padding: 74px 0;
+    }
+
+    .section-heading {
+      display: grid;
+      grid-template-columns: 0.7fr 1.3fr;
+      gap: 36px;
+      margin-bottom: 34px;
+      align-items: start;
+    }
+
+    .section-heading h2 {
+      color: var(--navy);
+      font-size: clamp(1.8rem, 3vw, 2.6rem);
+      line-height: 1.1;
+      letter-spacing: -0.035em;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 24px;
+      box-shadow: 0 12px 34px rgba(16, 35, 63, 0.055);
+    }
+
+    .card h3 {
+      color: var(--navy);
+      margin-bottom: 10px;
+      font-size: 1.08rem;
+    }
+
+    .card p, .card li {
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .card ul {
+      padding-left: 18px;
+      margin-top: 10px;
+    }
+
+    .timeline {
+      display: grid;
+      gap: 18px;
+    }
+
+    .timeline-item {
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      gap: 24px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 26px;
+    }
+
+    .date {
+      color: var(--gold);
+      font-weight: 800;
+      font-size: 0.95rem;
+    }
+
+    .timeline-item h3 {
+      color: var(--navy);
+      font-size: 1.22rem;
+      margin-bottom: 4px;
+    }
+
+    .role {
+      color: var(--blue);
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .timeline-item ul {
+      padding-left: 18px;
+      color: var(--muted);
+    }
+
+    .timeline-item li {
+      margin-bottom: 8px;
+    }
+
+    .tag-cloud {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .tag {
+      background: var(--soft-blue);
+      color: var(--blue);
+      border: 1px solid #d9e7f3;
+      padding: 8px 12px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 650;
+    }
+
+    .highlight {
+      background: var(--navy);
+      color: var(--white);
+      border-radius: 30px;
+      padding: 44px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      align-items: center;
+    }
+
+    .highlight h2 {
+      font-size: clamp(1.8rem, 3vw, 2.8rem);
+      line-height: 1.1;
+      letter-spacing: -0.035em;
+    }
+
+    .highlight p {
+      color: #d7e4f3;
+    }
+
+    .contact-box {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      padding: 34px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .contact-box h2 {
+      color: var(--navy);
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    .contact-box p {
+      color: var(--muted);
+    }
+
+    .contact-details {
+      display: grid;
+      gap: 12px;
+      color: var(--muted);
+    }
+
+    .contact-details a {
+      color: var(--blue);
+      font-weight: 700;
+    }
+
+    footer {
+      padding: 28px 0 44px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      text-align: center;
+    }
+
+    @media (max-width: 860px) {
+      .nav-links {
+        display: none;
+      }
+
+      .hero-grid,
+      .section-heading,
+      .highlight,
+      .contact-box,
+      .timeline-item {
+        grid-template-columns: 1fr;
+      }
+
+      .card-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 64px 0 48px;
+      }
+
+      section {
+        padding: 54px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="logo" href="#top">Rongrong <span>Luo</span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#fit">USCET Fit</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Program Associate Candidate · U.S.-China Education & Exchange</div>
+          <h1>Rongrong Luo</h1>
+          <p class="hero-subtitle">Bilingual program, education exchange, and public-sector operations professional.</p>
+          <p class="hero-text">
+            I bring experience across international development, public-sector science and education programs, curriculum design, communications, data reporting, and cross-cultural coordination. My work has focused on turning complex policy, learning, and exchange goals into structured programs, clear communications, and measurable outcomes.
+          </p>
+          <div class="button-row">
+            <a class="button primary" href="mailto:luorongrong1996@gmail.com">Contact Me</a>
+            <a class="button secondary" href="#fit">Why USCET</a>
+          </div>
+        </div>
+
+        <aside class="profile-card" aria-label="Profile summary">
+          <h2>Profile Snapshot</h2>
+          <div class="profile-list">
+            <div><strong>Focus</strong> U.S.-China relations, education exchange, program implementation, public communication</div>
+            <div><strong>Languages</strong> Chinese native proficiency; professional English; cross-cultural communication</div>
+            <div><strong>Education</strong> Johns Hopkins SAIS · Beijing Foreign Studies University · Shanghai International Studies University</div>
+            <div><strong>Experience</strong> Public-sector programs · UNDP data and reporting · education advising · curriculum design</div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-heading">
+          <h2>About</h2>
+          <p>
+            My background combines international affairs training, China-based program implementation, education-focused curriculum work, and hands-on administrative coordination. I am especially interested in work that strengthens mutual understanding through dialogue, learning, public engagement, and institutional exchange.
+          </p>
+        </div>
+        <div class="card-grid">
+          <article class="card">
+            <h3>International & China Lens</h3>
+            <p>Graduate training in international economics, South Asian studies, and diplomacy, with experience supporting UNDP regional data and reporting work across Asia-Pacific country offices.</p>
+          </article>
+          <article class="card">
+            <h3>Program Execution</h3>
+            <p>Experience designing and implementing structured learning programs, public-sector trainings, youth engagement activities, event logistics, feedback collection, and cross-department coordination.</p>
+          </article>
+          <article class="card">
+            <h3>Education & Communications</h3>
+            <p>Experience developing career and college readiness curriculum, translating learning goals into student-facing outputs, and preparing clear bilingual content for different audiences.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="fit">
+      <div class="container">
+        <div class="highlight">
+          <h2>Why I am a strong fit for USCET</h2>
+          <div>
+            <p>
+              USCET’s mission sits at the intersection of U.S.-China dialogue, education exchange, program operations, and public-facing communication. My experience aligns with the Program Associate role in four areas: program implementation, administrative coordination, bilingual communication, and education-oriented content design.
+            </p>
+          </div>
+        </div>
+        <br />
+        <div class="card-grid">
+          <article class="card">
+            <h3>Program Management</h3>
+            <ul>
+              <li>Plan structured learning and training programs from concept to implementation.</li>
+              <li>Coordinate across government, institutional, academic, and participant stakeholders.</li>
+              <li>Collect feedback and summarize outcomes for program improvement.</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Communications & Outreach</h3>
+            <ul>
+              <li>Write and edit bilingual program materials, public-facing updates, and institutional documents.</li>
+              <li>Support audience-centered messaging for programs, events, and education initiatives.</li>
+              <li>Use digital tools and AI-assisted workflows to improve content production efficiency.</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Operations & Administration</h3>
+            <ul>
+              <li>Support scheduling, logistics, event preparation, vendor coordination, and documentation.</li>
+              <li>Work with databases, reporting materials, participant information, and internal platforms.</li>
+              <li>Balance multiple responsibilities in detail-oriented, collaborative environments.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Experience</h2>
+          <p>Selected roles most relevant to USCET’s Program Associate position.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="date">Jul 2023 – Present</div>
+            <div>
+              <h3>Wuxi Association for Science and Technology</h3>
+              <div class="role">Program Officer · Learning-Oriented Program Design & Implementation</div>
+              <ul>
+                <li>Support the design and implementation of learning-oriented public programs for science and technology professionals, youth audiences, and institutional stakeholders.</li>
+                <li>Help translate policy communication and thematic activities into structured programs with clear learning goals, participant pathways, and implementation workflows.</li>
+                <li>Coordinate with provincial, municipal, and district-level government partners and support official document drafting and program communication.</li>
+                <li>Collect participant feedback and activity data to evaluate learning outcomes and improve future program formats.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="date">2023 – 2025</div>
+            <div>
+              <h3>CounseLight Academy</h3>
+              <div class="role">Career & College Readiness Curriculum Developer / Education Advisor</div>
+              <ul>
+                <li>Co-developed a Grade 10–12 career and college readiness curriculum covering self-assessment, academic planning, major and university fit, and application preparation.</li>
+                <li>Designed reflection tasks, assessment tools, interview simulations, and writing outputs to help students articulate personal development pathways.</li>
+                <li>Conducted one-on-one student and parent conversations to identify strengths, growth stories, and application strategies.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="date">Nov 2021 – Sep 2022</div>
+            <div>
+              <h3>United Nations Development Programme</h3>
+              <div class="role">Data Analysis Intern · Regional Bureau for Asia and the Pacific</div>
+              <ul>
+                <li>Worked with a strategic advisor to provide data support for 23 country offices and strengthen evidence-based planning and reporting.</li>
+                <li>Updated and maintained internal knowledge platforms to improve information readability and access.</li>
+                <li>Supported the preparation of a regional results report by integrating multi-country data and developing visualized outputs.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="date">Sep 2020 – May 2021</div>
+            <div>
+              <h3>Johns Hopkins University</h3>
+              <div class="role">Research Assistant</div>
+              <ul>
+                <li>Built and analyzed a database of World Bank Annual Bank Conference on Development Economics records from 1989 to 2019.</li>
+                <li>Supported academic event organization and research dissemination.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Selected Projects</h2>
+          <p>Examples of work that connect directly to USCET’s needs in fellowship support, education exchange, communications, implementation, and evaluation.</p>
+        </div>
+        <div class="card-grid">
+          <article class="card">
+            <h3>Youth Science & Technology Engagement Programs</h3>
+            <p>Planned and executed youth-facing programs that combine policy communication, professional development, public engagement, and structured participation.</p>
+          </article>
+          <article class="card">
+            <h3>Career & College Readiness Curriculum</h3>
+            <p>Built a multi-semester curriculum for high school students, integrating self-assessment, academic planning, application storytelling, and global education system comparison.</p>
+          </article>
+          <article class="card">
+            <h3>UNDP Regional Data & Reporting Support</h3>
+            <p>Supported data collection, internal platform updates, regional reporting, and visualization for multi-country development programming.</p>
+          </article>
+          <article class="card">
+            <h3>Program Feedback & Evaluation</h3>
+            <p>Collected participant feedback and activity data to summarize learning results and support iterative program improvement.</p>
+          </article>
+          <article class="card">
+            <h3>Institutional Writing & Public Communication</h3>
+            <p>Prepared official documents, program materials, and audience-facing communications for institutional and public-sector settings.</p>
+          </article>
+          <article class="card">
+            <h3>Digital Tools & AI Workflows</h3>
+            <p>Use AI tools, prompt workflows, and digital platforms to support writing, editing, information organization, and communication material development.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Skills</h2>
+          <p>Capabilities mapped to the Program Associate role.</p>
+        </div>
+        <div class="tag-cloud">
+          <span class="tag">Program Implementation</span>
+          <span class="tag">Education Exchange</span>
+          <span class="tag">U.S.-China Relations</span>
+          <span class="tag">Event Logistics</span>
+          <span class="tag">Stakeholder Coordination</span>
+          <span class="tag">Bilingual Writing</span>
+          <span class="tag">Chinese / English</span>
+          <span class="tag">Curriculum Design</span>
+          <span class="tag">Monitoring & Feedback</span>
+          <span class="tag">Data Reporting</span>
+          <span class="tag">Microsoft Office</span>
+          <span class="tag">Google Workspace</span>
+          <span class="tag">Social Media Content</span>
+          <span class="tag">Website Content Updates</span>
+          <span class="tag">AI-Assisted Workflows</span>
+          <span class="tag">Research Support</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <div>
+            <h2>Let’s connect.</h2>
+            <p>I am interested in program, education exchange, and communications roles that strengthen dialogue and mutual understanding across cultures.</p>
+          </div>
+          <div class="contact-details">
+            <div><strong>Email:</strong> <a href="mailto:luorongrong1996@gmail.com">luorongrong1996@gmail.com</a></div>
+            <div><strong>Phone:</strong> +86 198 2638 2560</div>
+            <div><strong>Location:</strong> China / Open to Washington, DC-based opportunities</div>
+            <div><strong>Languages:</strong> Chinese and English</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © 2026 Rongrong Luo. Built as a personal portfolio for program, education exchange, and international affairs opportunities.
+    </div>
+  </footer>
+</body>
+</html>
